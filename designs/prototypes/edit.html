@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Edit Post — Prototype</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 text-slate-900">
+    <div class="max-w-3xl mx-auto px-4 py-8">
+      <div class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-4">Edit Post</h2>
+        <form>
+          <label class="block mb-2 text-sm font-medium">Title</label>
+          <input value="Existing title" class="border rounded px-3 py-2 w-full mb-4">
+
+          <label class="block mb-2 text-sm font-medium">Content</label>
+          <textarea class="border rounded px-3 py-2 w-full h-48 mb-4">Existing content...</textarea>
+
+          <div class="flex items-center justify-between">
+            <a class="text-red-600" href="#">Delete</a>
+            <div>
+              <a class="mr-3 text-slate-600" href="#">Cancel</a>
+              <button class="bg-teal-500 text-white px-4 py-2 rounded">Save</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
